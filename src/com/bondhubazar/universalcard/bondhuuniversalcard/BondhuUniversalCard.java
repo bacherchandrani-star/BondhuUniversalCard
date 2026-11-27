@@ -53,8 +53,9 @@ import com.google.appinventor.components.runtime.AndroidNonvisibleComponent;
 import com.google.appinventor.components.runtime.AndroidViewComponent;
 import com.google.appinventor.components.runtime.ComponentContainer;
 import com.google.appinventor.components.runtime.EventDispatcher;
+import com.google.appinventor.components.annotations.Extension;
 
-
+@Extension
 @DesignerComponent(
     version = 2,
     description = "Universal Card Design Extension for Bondhu Bazar",
@@ -68,7 +69,6 @@ import com.google.appinventor.components.runtime.EventDispatcher;
 @UsesPermissions(
     permissionNames = "android.permission.INTERNET"
 )
-
 public class BondhuUniversalCard extends AndroidNonvisibleComponent {
 
     private final Context context;
